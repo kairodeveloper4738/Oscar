@@ -1,0 +1,9 @@
+{
+  "savedAt": "2026-11-29T02:50:49.474Z",
+  "reason": "startup",
+  "files": [
+    "db.json",
+    "verification.json",
+    "emoji-hashes.json"
+  ]
+}

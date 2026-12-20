@@ -1,0 +1,8 @@
+{
+  "savedAt": "2026-11-29T02:48:28.350Z",
+  "reason": "startup",
+  "files": [
+    "db.json",
+    "verification.json"
+  ]
+}

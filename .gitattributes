@@ -1,0 +1,35 @@
+# Normalize line endings for this repository.
+#
+# The project previously had no .gitattributes, and the working tree
+# mixed CRLF and LF across otherwise-identical files. That produced
+# enormous "whole file changed" diffs for single-line edits, made code
+# review effectively impossible, and caused unnecessary merge
+# conflicts. This does not change any file's actual content/logic —
+# only how line endings are stored in git and checked out.
+#
+# Strategy: normalize all text files to LF in the repository, and let
+# Git convert to the platform's native line ending on checkout only
+# where that historically matters (none needed here, since this is a
+# server-side Node.js project — Windows checkouts still get LF, which
+# every tool used here handles fine).
+
+* text=auto eol=lf
+
+# Explicit text types (redundant with text=auto but kept for clarity
+# and to make intent obvious to future contributors).
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Binary assets must never be touched by line-ending normalization.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.sqlite binary
+*.sqlite-shm binary
+*.sqlite-wal binary
+*.db binary

@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+logs/
+.idea/
+# Runtime SQLite database
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+# Server numbers are runtime data, like the ticket counters on the host
+data/serverNumbers.json

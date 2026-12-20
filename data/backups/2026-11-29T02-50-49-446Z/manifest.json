@@ -1,0 +1,9 @@
+{
+  "savedAt": "2026-11-29T02:50:49.507Z",
+  "reason": "startup",
+  "files": [
+    "oscar.sqlite",
+    "tickets.json",
+    "panelConfig.json"
+  ]
+}

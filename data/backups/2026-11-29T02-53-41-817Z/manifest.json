@@ -1,0 +1,9 @@
+{
+  "savedAt": "2026-11-29T02:53:41.851Z",
+  "reason": "shutdown:SIGINT",
+  "files": [
+    "oscar.sqlite",
+    "tickets.json",
+    "panelConfig.json"
+  ]
+}

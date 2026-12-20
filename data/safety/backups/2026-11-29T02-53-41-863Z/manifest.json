@@ -1,0 +1,9 @@
+{
+  "savedAt": "2026-11-29T02:53:41.886Z",
+  "reason": "shutdown:SIGINT",
+  "files": [
+    "db.json",
+    "verification.json",
+    "emoji-hashes.json"
+  ]
+}

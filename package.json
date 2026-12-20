@@ -1,0 +1,26 @@
+{
+  "name": "oscar-discord-bot",
+  "version": "1.0.0",
+  "description": "Oscar \u2014 moderation, server management and protection for Discord communities",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "deploy": "node deploy-commands.js",
+    "check": "node tests/validate.js",
+    "test": "node tests/run.js",
+    "audit": "node scripts/audit.js",
+    "secrets": "node scripts/check-secrets.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "12.9.0",
+    "country-state-city": "^3.2.1",
+    "discord.js": "^14.27.0",
+    "dotenv": "^17.4.2",
+    "geo-tz": "^8.1.8"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
